@@ -10,6 +10,7 @@ def show_inventory(inventory_list):
     else:
         print("---- DANH SÁCH HÀNG TỒN KHO ----")
         header = f"{"ID":<10} | {"Tên hàng hóa":<10} | {"Số lượng tồn kho":<10}"
+        print(header)
         print("-"*len(header))
         for item in inventory:
             print(f"{item['id']:<10} | {item['name']:<10} | {item['quantity']:<10}")
